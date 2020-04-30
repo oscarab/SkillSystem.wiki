@@ -10,6 +10,7 @@
     * [条件](https://github.com/oscarab/SkillSystem/wiki/条件)
     * [目标](https://github.com/oscarab/SkillSystem/wiki/目标)
     * [效果](https://github.com/oscarab/SkillSystem/wiki/效果)
+    * [持续时间与其他](https://github.com/oscarab/SkillSystem/wiki/持续时间与其他)
 
 ## 技能释放
 
