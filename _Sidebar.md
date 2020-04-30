@@ -1,6 +1,6 @@
 ## 介绍
 
-* [简介](https://github.com/oscarab/SkillSystem/wiki/简介)
+* [SkillSystem](https://github.com/oscarab/SkillSystem/wiki/SkillSystem)
 
 ## 技能编写
 
