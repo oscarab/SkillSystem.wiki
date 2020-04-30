@@ -1,1 +1,1 @@
-[技能编写](https://github.com/oscarab/SkillSystem/wiki/技能编写)  
+[技能编写](https://github.com/oscarab/SkillSystem/wiki/技能编写) - [技能释放](https://github.com/oscarab/SkillSystem/wiki/技能释放)  
