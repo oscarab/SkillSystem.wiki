@@ -7,3 +7,4 @@
 * [技能](https://github.com/oscarab/SkillSystem/wiki/技能编写)
   * [条件](https://github.com/oscarab/SkillSystem/wiki/条件)
   * [目标](https://github.com/oscarab/SkillSystem/wiki/目标)
+  * [效果](https://github.com/oscarab/SkillSystem/wiki/效果)
