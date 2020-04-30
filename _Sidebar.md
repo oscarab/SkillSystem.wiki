@@ -18,7 +18,7 @@
 
 ## 粒子效果
 
-* [例子曲线](https://github.com/oscarab/SkillSystem/wiki/粒子曲线)
+* [粒子曲线](https://github.com/oscarab/SkillSystem/wiki/粒子曲线)
 
 ## 配置文件
 
