@@ -21,3 +21,4 @@
 ## 配置文件
 
 * [config.yml](https://github.com/oscarab/SkillSystem/wiki/主配置文件)
+* [items.yml](https://github.com/oscarab/SkillSystem/wiki/物品配置文件)
