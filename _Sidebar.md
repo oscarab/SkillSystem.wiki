@@ -14,6 +14,8 @@
 
 ## 技能释放
 
+* [技能释放](https://github.com/oscarab/SkillSystem/wiki/技能释放)
+
 ## 粒子效果
 
 ## 配置文件
