@@ -20,3 +20,4 @@
 
 ## 配置文件
 
+* [config.yml](https://github.com/oscarab/SkillSystem/wiki/主配置文件)
